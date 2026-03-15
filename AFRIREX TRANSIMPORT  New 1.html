@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<!-- saved from url=(0092)file:///C:/Users/ik/OneDrive/Afbeeldingen/Nouveau%20dossier/Afrirex%20Transimport%20new.html -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRIREX TRANSIMPORT - Votre Expert en marketing grossiste et Transport livreson</title>
+    <style>
+        :root {
+            --primary-color: #1a252f; /* Bleu nuit professionnel */
+            --accent-color: #f39c12; /* Orange pour l'action */
+            --light-bg: #ecf0f1;
+            --text-color: #333;
+        }
+
+        body { font-family: 'Poppins', sans-serif; margin: 0; background-color: var(--light-bg); color: var(--text-color); }
+        a { text-decoration: none; color: inherit; }
+
+        /* --- En-tête (Header) --- */
+        header { background: white; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { height: 60px; width: auto; }
+        .logo span { color: var(--accent-color); }
+        nav a { margin: 0 15px; font-weight: 500; color: var(--primary-color); transition: 0.3s; }
+        nav a:hover { color: var(--accent-color); }
+        .btn-contact { background: var(--primary-color); color: white; padding: 10px 20px; border-radius: 25px; font-weight: bold; }
+        .btn-contact:hover { background: var(--accent-color); }
+.btn-whatsapp {
+    display: block;
+    background: #25D366; /* Vert WhatsApp */
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+.btn-whatsapp:hover {
+    background: #128C7E;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+
+        /* --- Section Présentation --- */
+        .hero { background: var(--primary-color); color: white; padding: 80px 50px; text-align: center; }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.2rem; max-width: 800px; margin: 0 auto; opacity: 0.9; }
+
+        /* --- Zone Vidéo (Nouveau !) --- */
+        .video-showcase { max-width: 1000px; margin: -50px auto 50px; padding: 20px; background: white; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center; }
+        .video-showcase h3 { margin-top: 0; color: var(--primary-color); }
+        .video-container { position: relative; padding-bottom: 56.25%; /* Ratio 16:9 */ height: 0; overflow: hidden; border-radius: 8px; }
+        .video-container video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+
+        /* --- Grille de Produits --- */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; margin-bottom: 50px; }
+
+        .product-card { background: white; border-radius: 12px; overflow: hidden; transition: 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+
+        /* --- Galerie Photos Produit (Nouveau !) --- */
+        .product-gallery { position: relative; }
+        .product-image { width: 100%; height: 350px; object-fit: cover; }
+        
+        /* Conteneur pour les miniatures */
+        .thumbnails { display: flex; gap: 5px; padding: 10px; border-top: 1px solid #eee; }
+        .thumbnail { width: 60px; height: 60px; object-fit: cover; border-radius: 4px; cursor: pointer; border: 2px solid transparent; }
+        .thumbnail:hover, .thumbnail.active { border-color: var(--accent-color); }
+
+        /* --- Détails Produit --- */
+        .product-details { padding: 20px; }
+        .product-category { font-size: 0.85rem; color: #7f8c8d; text-transform: uppercase; letter-spacing: 1px; }
+        .product-title { font-size: 1.3rem; margin: 10px 0; color: var(--primary-color); }
+        .product-price { font-size: 1.5rem; font-weight: bold; color: var(--accent-color); margin-bottom: 15px; }
+        
+        .product-features { list-style: none; padding: 0; margin-bottom: 20px; color: #7f8c8d; font-size: 0.9rem; }
+        .product-features li::before { content: '✓'; color: #27ae60; margin-right: 10px; }
+
+        .btn-order { display: block; background: var(--primary-color); color: white; text-align: center; padding: 12px; border-radius: 6px; font-weight: bold; transition: 0.3s; }
+        .btn-order:hover { background: var(--accent-color); }
+
+        /* --- Pied de page --- */
+        footer { background: var(--primary-color); color: white; padding: 50px; text-align: center; margin-top: auto; }
+        .footer-logo { font-size: 1.5rem; font-weight: bold; margin-bottom: 20px; }
+
+        /* Additional effects for professionalism */
+        .hero { background: linear-gradient(135deg, var(--primary-color), #34495e); animation: fadeInUp 1s ease; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .product-card { animation: fadeIn 0.6s ease; animation-fill-mode: both; }
+        .product-card:nth-child(1) { animation-delay: 0.1s; }
+        .product-card:nth-child(2) { animation-delay: 0.2s; }
+        .product-card:nth-child(3) { animation-delay: 0.3s; }
+        .product-card:nth-child(4) { animation-delay: 0.4s; }
+        .product-card:nth-child(5) { animation-delay: 0.5s; }
+        .product-card:nth-child(6) { animation-delay: 0.6s; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .btn-order:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .btn-contact:hover { transform: scale(1.05); }
+        .btn-whatsapp:hover { transform: scale(1.05); }
+        header { animation: slideDown 0.8s ease; }
+        @keyframes slideDown {
+            from { transform: translateY(-100%); }
+            to { transform: translateY(0); }
+        }
+        .video-showcase { animation: zoomIn 1s ease; }
+        @keyframes zoomIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        /* About section */
+        .about { background: white; padding: 60px 50px; text-align: center; margin: 40px 0; box-shadow: 0 4px 15px rgba(0,0,0,0.05); animation: fadeInUp 1s ease; }
+        .about h2 { color: var(--primary-color); margin-bottom: 30px; font-size: 2.2rem; }
+        .about p { max-width: 900px; margin: 0 auto 20px; line-height: 1.6; color: var(--text-color); }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="file:///C:/Users/ik/OneDrive/Afbeeldingen/Nouveau%20dossier/Afrirex%20Transimport%20new.html#"><img src="./AFRIREX TRANSIMPORT  New 1_files/logo.jpg" alt="Afrirex Transimport" class="logo"></a>
+    <nav>
+        <a href="file:///C:/Users/ik/OneDrive/Afbeeldingen/Nouveau%20dossier/Afrirex%20Transimport%20new.html#catalogue">Catalogue</a>
+        <a href="file:///C:/Users/ik/OneDrive/Afbeeldingen/Nouveau%20dossier/Afrirex%20Transimport%20new.html#arrives">Arrivages</a>
+        <a href="file:///C:/Users/ik/OneDrive/Afbeeldingen/Nouveau%20dossier/Afrirex%20Transimport%20new.html#contact" class="btn-contact">Contact Direct</a>
+        <a href="https://wa.me/23530955814?text=Bonjour,%20je%20souhaite%20conna%C3%AEtre%20le%20prix%20d%27un%20produit" target="_blank" class="btn-whatsapp">
+           Demander le prix via WhatsApp
+        </a>
+
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Importation et Distribution de Qualité</h2>
+    <p>Nous sommes spécialisés dans l'importation et la vente de véhicules (voitures, motos, vélos et plus), de vêtements (habits, chaussures, sacs et accessoires), et d'appareils électroniques et électriques (téléphones, outils ménagers, électroménagers et autres). Produits neufs, reconditionnés et de qualité garantie au meilleur prix.</p>
+</section>
+
+<section class="about">
+    <h2>À propos d'Afrirex Transimport</h2>
+    <p>Afrirex Transimport est une entreprise spécialisée dans l’approvisionnement et l’importation de produits destinés aux revendeurs et grossistes. Notre mission est de faciliter l’accès à des marchandises de qualité pour les professionnels souhaitant développer leur activité commerciale.</p>
+    <p>Nous proposons l’achat en gros d’une large gamme de produits, notamment :</p>
+    <ul style="text-align: left; display: inline-block; margin: 20px auto;">
+        <li>vêtements et articles de mode</li>
+        <li>véhicules</li>
+        <li>appareils électroniques et électroménagers</li>
+        <li>équipements et divers produits de consommation</li>
+    </ul>
+    <p>Grâce à un réseau international de partenaires fiables, Afrirex Transimport assure l’approvisionnement de ses marchandises depuis plusieurs pays reconnus pour la qualité de leur production, notamment la Chine, la France, la Turquie et le Canada.</p>
+    <p>Nous organisons l’exportation et la livraison de ces produits vers l’Afrique ainsi que vers tout autre pays selon les besoins de nos clients. Notre objectif est d’offrir aux revendeurs et aux grossistes une solution simple, sécurisée et compétitive pour s’approvisionner en grandes quantités.</p>
+    <p>Avec Afrirex Transimport, vous bénéficiez d’un partenaire engagé, capable de vous accompagner dans le développement de votre commerce grâce à un accès direct à des fournisseurs internationaux et à des produits variés à des prix avantageux.</p>
+</section>
+
+<div class="video-showcase">
+    <h3>🎥 Découvrez nos Derniers Arrivages</h3>
+    <p>Visualisez la qualité de nos produits avant d'acheter.</p>
+    <div class="video-container">
+        <video controls="">
+            <source src="AFRIREX TRANSIMPORT  New 1_files/arrivages.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+    </div>
+</div>
+
+<div class="container" id="catalogue">
+    <div class="product-grid">
+
+        <div class="product-card">
+            <div class="product-gallery">
+                <img src="./AFRIREX TRANSIMPORT  New 1_files/textile.jpg" alt="Costume Blanc Rayé" class="product-image" id="mainImage1">
+                <div class="thumbnails">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile (2).jpg" alt="Several luxury scarves with designer patterns and bold stripes in black, beige, green, and red are draped on mannequins and arranged on a flat surface. Logos from Gucci and Louis Vuitton are visible, along with a Louis Vuitton tag displaying the text Louis Vuitton. The background is neutral gray, creating an elegant and sophisticated atmosphere." class="thumbnail active" onclick="changeImage(&#39;mainImage1&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile (1).jpg" alt="Vue 2" class="thumbnail" onclick="changeImage(&#39;mainImage1&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile (3).jpg" alt="Vue 3" class="thumbnail" onclick="changeImage(&#39;mainImage1&#39;, this.src)">
+                    </div>
+            </div>
+            <div class="product-details">
+                <span class="product-category">Mode Homme</span>
+                <h3 class="product-title">Costume Blanc Rayé Slim Fit</h3>
+                <p>Commande en gros uniquement.</p>
+                <ul class="product-features">
+                    <li>Marque MODA</li>
+                    <li>Veste double boutonnage</li>
+                    <li>Tailles disponibles : 48, 50, 52</li>
+                </ul>
+                <a href="https://wa.me/23530955814?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20produit%20:%20Costume%20Blanc%20Ray%C3%A9%20Slim%20Fit" class="btn-order">Demander via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-gallery">
+                <img src="./AFRIREX TRANSIMPORT  New 1_files/automobile.jpg" alt="Chevrolet Malibu" class="product-image" id="mainImage2">
+                <div class="thumbnails">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/automobile  (4).jpg" alt="Avant" class="thumbnail active" onclick="changeImage(&#39;mainImage2&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/automobile (2).jpg" alt="Arrière" class="thumbnail" onclick="changeImage(&#39;mainImage2&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/automobile  (3).jpg" alt="Intérieur" class="thumbnail" onclick="changeImage(&#39;mainImage2&#39;, this.src)">
+                </div>
+            </div>
+            <div class="product-details">
+                <span class="product-category">Automobile</span>
+                <h3 class="product-title">Chevrolet Malibu 2020</h3>
+                <a href="https://wa.me/23530955814?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20produit%20:%20Chevrolet%20Malibu%202020" class="btn-order">Demander via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-gallery">
+                <img src="./AFRIREX TRANSIMPORT  New 1_files/moto (1).jpg" alt="Moto Sportive" class="product-image" id="mainImage3">
+                <div class="thumbnails">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/moto (2).jpg" alt="Vue 1" class="thumbnail active" onclick="changeImage(&#39;mainImage3&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/moto (3).jpg" alt="Vue 2" class="thumbnail" onclick="changeImage(&#39;mainImage3&#39;, this.src)">
+                </div>
+            </div>
+            <div class="product-details">
+                <span class="product-category">Moto</span>
+                <h3 class="product-title">Moto Sportive 250cc</h3>
+                <ul class="product-features">
+                    <li>Marque Yamaha</li>
+                    <li>Moteur 250cc</li>
+                    <li>État : Neuf</li>
+                </ul>
+                <a href="https://wa.me/23530955814?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20produit%20:%20Moto%20Sportive%20250cc" class="btn-order">Demander via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-gallery">
+                <img src="./AFRIREX TRANSIMPORT  New 1_files/telephone (1).jpg" alt="Smartphone" class="product-image" id="mainImage4">
+                <div class="thumbnails">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/telephone (2).jpg" alt="Vue 1" class="thumbnail active" onclick="changeImage(&#39;mainImage4&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/telephone (3).jpg" alt="Vue 2" class="thumbnail" onclick="changeImage(&#39;mainImage4&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/telephone (4).jpg" alt="Vue 3" class="thumbnail" onclick="changeImage(&#39;mainImage4&#39;, this.src)">
+                </div>
+            </div>
+            <div class="product-details">
+                <span class="product-category">Électronique</span>
+                <h3 class="product-title">Smartphone Android iphones</h3>
+                <ul class="product-features">
+                    <li>Marque Samsung iphone</li>
+                    <li>Écran 6.5"</li>
+                    <li>Caméra puissante</li>
+                </ul>
+                <a href="https://wa.me/23530955814?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20produit%20:%20Smartphone%20Android%20128GB" class="btn-order">Demander via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-gallery">
+                <img src="./AFRIREX TRANSIMPORT  New 1_files/textile  (10).jpg" alt="Vetements Élégants" class="product-image" id="mainImage5">
+                <div class="thumbnails">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile  (1).jpg" alt="Vue 1" class="thumbnail active" onclick="changeImage(&#39;mainImage5&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile  (2).jpg" alt="Vue 2" class="thumbnail" onclick="changeImage(&#39;mainImage5&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile  (3).jpg" alt="Vue 3" class="thumbnail" onclick="changeImage(&#39;mainImage5&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/textile  (4).jpg" alt="Vue 4" class="thumbnail" onclick="changeImage(&#39;mainImage5&#39;, this.src)">
+                </div>
+            </div>
+            <div class="product-details">
+                <span class="product-category">Mode Femme Hommes Enfants</span>
+                <h3 class="product-title">Vetements Élégant Soirée</h3>
+                <h3 class="product-price">haussures</h3>
+                <p>Commande en gros uniquement.</p>
+                <ul class="product-features">
+                    <li>Taille S-M-L</li>
+                    <li>Tissu Premium</li>
+                    <li>Couleur : toutes les couleurs</li>
+                </ul>
+                <a href="https://wa.me/23530955814?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20produit%20:%20Vetements%20%C3%89l%C3%A9gants%20Soir%C3%A9e" class="btn-order">Demander via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-gallery">
+                <img src="./AFRIREX TRANSIMPORT  New 1_files/électronique 3.jpg" alt="Outils Électriques" class="product-image" id="mainImage6">
+                <div class="thumbnails">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/electronique1.jpg" alt="Vue 1" class="thumbnail active" onclick="changeImage(&#39;mainImage6&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/electronique.jpg" alt="Vue 2" class="thumbnail" onclick="changeImage(&#39;mainImage6&#39;, this.src)">
+                    <img src="./AFRIREX TRANSIMPORT  New 1_files/electronique (5).jpg" alt="Vue 3" class="thumbnail" onclick="changeImage(&#39;mainImage6&#39;, this.src)">
+                </div>
+            </div>
+            <div class="product-details">
+                <span class="product-category">Outils</span>
+                <h3 class="product-title">Outils Électriques et Électroniques</h3>
+                <ul class="product-features">
+                    <li>Perceuses, scies, multimètres</li>
+                    <li>Marques reconnues</li>
+                    <li>État : Neuf</li>
+                </ul>
+                <a href="https://wa.me/23530955814?text=Bonjour,%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20produit%20:%20Outils%20%C3%89lectriques%20et%20%C3%89lectroniques" class="btn-order">Demander via WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer id="contact">
+    <div class="footer-logo">AFRIREX TRANSIMPORT</div>
+    <p>Contactez-nous pour toute demande d'import ou de partenariat.</p>
+    <p>📧 contact@afrirextransimport.com | 📞 +235 309 558 14</p>
+    <p>© 2026 Afrirex Transimport - Tous droits réservés.</p>
+</footer>
+
+<script>
+    function changeImage(mainImageId, src) {
+        document.getElementById(mainImageId).src = src;
+        
+        // Optionnel : Gérer la classe 'active' sur la miniature
+        let card = document.getElementById(mainImageId).closest('.product-card');
+        let thumbnails = card.querySelectorAll('.thumbnail');
+        thumbnails.forEach(thumb => thumb.classList.remove('active'));
+        event.target.classList.add('active');
+    }
+</script>
+
+
+
+</body></html>
